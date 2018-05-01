@@ -7,7 +7,7 @@
 |Fedora|27, 28|-|GNOME|
 |macOS|10.13[2]|High Sierra|-|
 
-[1] OTPClient can be run on Ubuntu 16.04 only with [Flatpak](#flatpak).
+[1] OTPClient can be run on Ubuntu 16.04 only with [Flatpak](https://github.com/paolostivanin/OTPClient/wiki/Flatpak).
 
 [2] For MacOS you need to install:
 - with brew: `cmake`, `gkt+3`, `gnome-icon-theme`, `libzip`, `libgcrypt`
