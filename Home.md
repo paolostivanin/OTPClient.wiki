@@ -1,4 +1,5 @@
 Welcome to the OTPClient wiki!
 
+- [Screenshots](https://github.com/paolostivanin/OTPClient/wiki/Screenshosts)
 - [How to use OTPClient](https://github.com/paolostivanin/OTPClient/wiki/How-to-use-OTPClient)
 - [Secure memory limitations](https://github.com/paolostivanin/OTPClient/wiki/Secure-Memory-Limitations)
