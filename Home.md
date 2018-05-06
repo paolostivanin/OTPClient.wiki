@@ -5,3 +5,4 @@ Welcome to the OTPClient wiki!
 - [Secure memory limitations](https://github.com/paolostivanin/OTPClient/wiki/Secure-Memory-Limitations)
 - [Flatpak](https://github.com/paolostivanin/OTPClient/wiki/Flatpak)
 - [Tested OS](https://github.com/paolostivanin/OTPClient/wiki/Tested-OS)
+- [Steam Support](https://github.com/paolostivanin/OTPClient/wiki/Steam-Support)
