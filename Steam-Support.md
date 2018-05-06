@@ -5,3 +5,4 @@ I fully support and quote the author of andOTP, so I'm just going to leave the l
 Short summary:
 * full support for Steam will **never** be introduced in OTPClient
 * you will be able to handle SteamGuard OTPs, but **you** are responsible for finding and converting the secret to base32
+* this feature requires [libcotp](https://github.com/paolostivanin/libcotp) **>= 1.0.12** and OTPClient **>= 1.2.1**
