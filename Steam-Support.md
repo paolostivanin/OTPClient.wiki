@@ -1,0 +1,1 @@
+I fully quote the author of andOTP, so I will just copy paste the link: https://github.com/andOTP/andOTP/wiki/Special-features#steamguard-codes
