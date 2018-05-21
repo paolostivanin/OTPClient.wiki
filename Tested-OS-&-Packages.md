@@ -14,3 +14,12 @@
 - with brew: `cmake`, `gkt+3`, `gnome-icon-theme`, `zbar`, `libzip`, `libgcrypt`
   - create the missing symlink: `ln -s /usr/local/Cellar/libzip/<VERSION>/lib/libzip/include/zipconf.h /usr/local/include/`
 - compile and install manually: `libcotp` and`jansson`
+
+### Packages
+Personally, I prefer to spend time on development rather than packaging for the myriads of systems out there. If you want to maintain the package for your favourite/daily driver distro(s), feel free to drop me an email or open a PR with an update for this section :)
+
+|Distro|Link|
+|:-:|:---:|
+|Archlinux|https://aur.archlinux.org/packages/otpclient|
+|Gentoo linux|https://github.com/mPolr/overlay|
+|Ubuntu|https://launchpad.net/~dawidd0811/+archive/ubuntu/otpclient|
