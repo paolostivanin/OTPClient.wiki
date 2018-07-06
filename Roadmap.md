@@ -13,3 +13,4 @@ Release 1.3.0 (Aug/2018):
 - single click show OTPs, copy value to the clipboard and send notification
 - double click copy a value to the clipboard and send notification
 - add support for 60s tokens
+- add support for Steam tokens
