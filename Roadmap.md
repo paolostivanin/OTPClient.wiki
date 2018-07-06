@@ -5,6 +5,7 @@ Release 1.3.0 (Aug/2018):
   - remove tick box
   - add "validity" column to every TOTP and only show the countdown when the OTP row has been selected
   - remove global countdown
+  - add db path to the initial password dialog
 - add keyboard shortcuts
 - add settings menu
   - auto hide OTPs after some time
