@@ -6,3 +6,4 @@ Welcome to the OTPClient wiki!
 - [Flatpak](https://github.com/paolostivanin/OTPClient/wiki/Flatpak)
 - [Tested OS & Packages](https://github.com/paolostivanin/OTPClient/wiki/Tested-OS-&-Packages)
 - [Steam Support](https://github.com/paolostivanin/OTPClient/wiki/Steam-Support)
+- [Roadmap](https://github.com/paolostivanin/OTPClient/wiki/Steam-Support)
