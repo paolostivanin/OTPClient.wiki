@@ -4,8 +4,8 @@
 |Ubuntu|16.04, 18.04|-|GNOME|
 |Debian|9|stable|GNOME|
 |Solus|-|stable|Budgie|
-|Fedora|27, 28|-|GNOME|
-|openSUSE|-|Tumbleweed|GNOME|
+|Fedora|28|-|GNOME|
+|openSUSE|-|Leap, Tumbleweed|GNOME|
 |macOS|10.13[1]|High Sierra|-|
 
 [1] For MacOS you need to install:
