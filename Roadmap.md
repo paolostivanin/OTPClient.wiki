@@ -1,4 +1,4 @@
-Release 1.3.0 (Aug/2018):
+Release 1.3.0 (Sep/2018):
 - cleanup codebase
   - move ui code to xml
 - improve ui
@@ -14,3 +14,5 @@ Release 1.3.0 (Aug/2018):
 - double click copy a value to the clipboard and send notification
 - add support for 60s tokens
 - add support for Steam tokens
+
+https://github.com/paolostivanin/OTPClient/projects/2
