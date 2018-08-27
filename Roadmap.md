@@ -14,6 +14,12 @@ Release 1.3.0 (Sep/2018):
 - double click copy a value to the clipboard and send notification
 - add support for 60s tokens
 - add support for Steam tokens
+
+https://github.com/paolostivanin/OTPClient/projects/2
+
+-------------------------------
+
+Release 1.4.0 (Nov-Dec/2018):
 - add better search support
   - setting property where user can choose between search by "label" or by "issuer"
 
