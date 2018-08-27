@@ -23,4 +23,4 @@ Release 1.4.0 (Nov-Dec/2018):
 - add better search support
   - setting property where user can choose between search by "label" or by "issuer"
 
-https://github.com/paolostivanin/OTPClient/projects/2
+https://github.com/paolostivanin/OTPClient/projects/1
