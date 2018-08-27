@@ -15,5 +15,6 @@ Release 1.3.0 (Sep/2018):
 - add support for 60s tokens
 - add support for Steam tokens
 - add better search support
+  - setting property where user can choose between search by "label" or by "issuer"
 
 https://github.com/paolostivanin/OTPClient/projects/2
