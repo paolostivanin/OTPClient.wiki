@@ -17,3 +17,6 @@ There are multiple ways to add a new token to the app:
 ### Delete a token
 To delete a token, you have to tick the row(s) you want to delete and then press the `-` button on the header bar (top left corner).
 Please note that the row(s) **must be ticked** and not just selected.
+
+### Showing a token
+TODO
