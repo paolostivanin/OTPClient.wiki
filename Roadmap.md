@@ -1,4 +1,4 @@
-Release 1.3.0 (Sep/2018):
+Release 1.3.0 (Oct 2018):
 - cleanup codebase
   - move ui code to xml
 - improve ui
@@ -21,7 +21,7 @@ https://github.com/paolostivanin/OTPClient/projects/2
 
 -------------------------------
 
-Release 1.4.0 (Nov-Dec/2018):
+Release 1.4.0 (Dec 2018):
 - add Authy support (import and export)
 - add WinAuth support (import and export)
 - add andOTP exports
