@@ -12,8 +12,8 @@ Release 1.3.0 (Oct 2018):
   - enable/disable notification (off by default)
   - choose whether search should be done by label or issuer (label by default)
 - single click show OTPs, copy value to the clipboard and send notification
-- add support for custom periods (10-120 seconds inclusive)
-- add support for custom digits (4 - 10 inclusive)
+- add support for custom periods (10 - 120 seconds inclusive)
+- add support for custom digits (4 - 10 digits inclusive)
 - add support for Steam tokens
 - add shortcut window that shows all available shortcuts
 
