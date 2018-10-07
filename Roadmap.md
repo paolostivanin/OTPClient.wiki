@@ -15,7 +15,7 @@ Release 1.3.0 (Oct 2018):
 - add support for custom periods (10-120 seconds inclusive)
 - add support for custom digits (4 - 10 inclusive)
 - add support for Steam tokens
-- add shortcut window to show all available shortcuts
+- add shortcut window that shows all available shortcuts
 
 https://github.com/paolostivanin/OTPClient/projects/2
 
