@@ -15,8 +15,12 @@ There are multiple ways to add a new token to the app:
 4. by manually entering the needed info (Manually)
 
 ### Delete a token
-To delete a token, you have to tick the row(s) you want to delete and then press the `-` button on the header bar (top left corner).
-Please note that the row(s) **must be ticked** and not just selected.
+To delete one or more token just click on the `-` sign next to the `+`. The button will become red and, from now on, every time you click on a row, the row will be deleted.
+To exit the deletion mode, just click on the `-` button again.
 
 ### Showing a token
-TODO
+To show a token you just need to click (or hit enter or spacebar) on the desired row. This will:
+- show the token
+- copy the token to the clipboard
+- show a notification
+Each token is shown by default only 1 time. If you'd prefer to see the current token and the next one, you just need to activate the property "Show next OTP" from the settings menu (top right corner, then click settings)
