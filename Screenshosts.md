@@ -1,6 +1,6 @@
 ![Empty main window](https://github.com/paolostivanin/OTPClient/blob/master/data/screenshots/emptymainwin.png?raw=true "Empty main window")
 ![Main window](https://github.com/paolostivanin/OTPClient/blob/master/data/screenshots/main.png?raw=true "Main window")
-![Add tokens](https://github.com/paolostivanin/OTPClient/blob/master/data/screenshots/manualadd.png?raw=true "Add new tokens")
+![Manually add tokens](https://github.com/paolostivanin/OTPClient/blob/master/data/screenshots/manualadd.png?raw=true "Add new token")
 ![General menu](https://github.com/paolostivanin/OTPClient/blob/master/data/screenshots/hambmenu.png?raw=true "Settings menu")
 ![Settings](https://github.com/paolostivanin/OTPClient/blob/master/data/screenshots/settings.png?raw=true "Settings")
 ![Add menu](https://github.com/paolostivanin/OTPClient/blob/master/data/screenshots/addmenu.png?raw=true "Settings menu")
