@@ -1,4 +1,4 @@
-:warning: Requires OTPClient **v1.3.0** (not yet released) and greater.
+:warning: Requires OTPClient **v1.3.0** and greater.
 
 `ctrl-a` open add menu
   - `ctrl-w` scan webcam
