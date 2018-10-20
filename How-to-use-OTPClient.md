@@ -25,6 +25,6 @@ To show a token you just need to click (or hit enter or spacebar) on the desired
 - show a notification
 Each token is shown by default only 1 time. If you'd prefer to see the current token and the next one, you just need to activate the property "Show next OTP" from the settings menu (top right corner, then click settings)
 
-### Search a token
+### Search for a token
 By default, a token is searched by its `label`. If you prefer searching by `Issuer`, you can change this property from the top right menu, under settings.
 Please note that **it's not possible** to search by label **and** issuer at the same time
