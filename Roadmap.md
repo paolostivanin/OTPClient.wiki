@@ -1,4 +1,4 @@
-Release 1.4.0 (Feb 2019):
+Release 1.4.0 (Feb/Mar 2019):
 - add Authy support (import and export)
 - add WinAuth support (import and export)
 - add andOTP exports
