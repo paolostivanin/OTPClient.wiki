@@ -28,3 +28,9 @@ Each token is shown by default only 1 time. If you'd prefer to see the current t
 ### Search for a token
 By default, a token is searched by its `label`. If you prefer searching by `Issuer`, you can change this property from the top right menu, under settings.
 Please note that **it's not possible** to search by label **and** issuer at the same time
+
+### Import and Export
+OTPClient supports:
+- importing encrypted Authenticator Plus backup
+- importing and exporting password encrypted andOTP backup
+To import/export a third party file, just open the menu on the top right, select Import or Export and then select the correct provider.
