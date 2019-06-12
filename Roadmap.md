@@ -1,2 +1,2 @@
-Release 1.5.0 (TBD):
+Release 2.0.0 (TBD):
 - TBD
