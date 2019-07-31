@@ -21,7 +21,7 @@ To exit the deletion mode, just click on the `-` button again.
 ### Showing a token
 To show a token you just need to click (or hit enter or spacebar) on the desired row. This will:
 - show the token
-- copy the token to the clipboard
+- copy the token to the clipboard (**only the default clipboard is supported. External clipboard managers may or may not work**)
 - show a notification
 Each token is shown by default only 1 time. If you'd prefer to see the current token and the next one, you just need to activate the property "Show next OTP" from the settings menu (top right corner, then click settings)
 
