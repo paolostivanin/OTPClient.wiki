@@ -1,11 +1,11 @@
 Every pull request and every commit to master is tested (= check that OTPClient can be compiled) on the following systems:
-- Ubuntu 16.04
 - Ubuntu 18.04
-- Fedora 28
+- Ubuntu latest stable
+- Fedora latest stable
 - OpenSUSE Leap
 - OpenSUSE Tumbleweed (my current distro)
 - Arch Linux
-- Debian stable
+- Debian latest stable
 
 ### Packages
 Personally, I prefer to spend time on development rather than packaging for the myriads of systems out there. If you want to maintain the package for your favourite/daily driver distro(s), feel free to drop me an email or [open an issue](https://github.com/paolostivanin/OTPClient/issues), so that I can update this page accordingly :)
