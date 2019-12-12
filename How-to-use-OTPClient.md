@@ -24,7 +24,9 @@ After the first run, every time you start the program you will be asked to enter
 There are multiple ways to add a new token to the app:
 1. by using the webcam to scan a qrcode, for example, from your smartphone (Scan using webcam)
 2. by taking a screenshot of the screen you are currently using (Take screenshot). **This requires gnome-shell**
-3. by uploading a qrcode (Select photo). You can, for example, take a screenshot using another tool and then upload the photo using this option.
+3. from a QR code. Here you can choose between:
+    - importing a QR code stored as a `png` file on the disk
+    - importing a QR code from clipboard (tested on GNOME and KDE). Please note that when using Spectacle on KDE the image must be copied to clipboard **before** selecting this option
 4. by manually entering the needed info (Manually)
 
 ### Delete token
