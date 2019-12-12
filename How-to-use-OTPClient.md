@@ -1,3 +1,16 @@
+## Table of Contents  
+* [First run](#first-run)
+* [Add token](#add-token)
+* [Delete token](#delete-token)
+* [Show token](#show-token)
+* [Search token](#search-token)
+* [Sort token](#sort-token)
+* [Import and Export](#import-and-export)
+* [Lock and Auto-lock](#lock-and-auto-lock)
+* [CLI](#cli)
+
+### First run
+
 On the first run, you will be asked:
 
 1. where to store the database file
@@ -7,18 +20,18 @@ Please keep in mind that the **password can't be recovered**. This means that if
 
 After the first run, every time you start the program you will be asked to enter the password you have previously chosen.
 
-### Add a token
+### Add token
 There are multiple ways to add a new token to the app:
 1. by using the webcam to scan a qrcode, for example, from your smartphone (Scan using webcam)
 2. by taking a screenshot of the screen you are currently using (Take screenshot). **This requires gnome-shell**
 3. by uploading a qrcode (Select photo). You can, for example, take a screenshot using another tool and then upload the photo using this option.
 4. by manually entering the needed info (Manually)
 
-### Delete a token
-To delete one or more token just click on the `-` sign next to the `+`. The button will become red and, from now on, every time you click on a row, the row will be deleted.
+### Delete token
+To delete one or more tokens just click on the `-` sign next to the `+`. The button will become red and, from now on, every time you click on a row, the row will be deleted.
 To exit the deletion mode, just click on the `-` button again.
 
-### Showing a token
+### Show token
 To show a token you just need to click (or hit enter or spacebar) on the desired row. This will:
 - show the token
 - copy the token to the clipboard (**only the default clipboard is supported. External clipboard managers may or may not work**)
@@ -26,12 +39,22 @@ To show a token you just need to click (or hit enter or spacebar) on the desired
 
 Each token is shown by default only 1 time. If you'd prefer to see the current token and the next one, you just need to activate the property "Show next OTP" from the settings menu (top right corner, then click settings)
 
-### Search for a token
+### Search token
 By default, a token is searched by its `label`. If you prefer searching by `Issuer`, you can change this property from the top right menu, under settings.
 Please note that **it's not possible** to search by label **and** issuer at the same time
 
+### Sort token
+It's possible to sort the tokens on the main view by either account or issuer, by just clicking on the relative column headers called "Account" and "Issuer".
+
 ### Import and Export
 OTPClient supports:
-- importing encrypted Authenticator Plus backup
-- importing and exporting password encrypted andOTP backup
-To import/export a third party file, just open the menu on the top right, select Import or Export and then select the correct provider.
+- importing encrypted [Authenticator Plus](https://play.google.com/store/apps/details?id=com.mufri.authenticatorplus) backup
+- importing and exporting both encrypted (andOTP **v0.6.3 and greater**) and plain text [andOTP](https://github.com/andOTP/andOTP/) backups.
+
+To import/export a file, just open the hamburger menu on the top right, select Import or Export and then select the correct provider.
+
+### Lock and Auto-lock
+TBD
+
+### CLI
+TBD
