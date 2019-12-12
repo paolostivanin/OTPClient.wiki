@@ -54,7 +54,7 @@ OTPClient supports:
 To import/export a file, just open the hamburger menu on the top right, select Import or Export and then select the correct provider.
 
 ### Lock and Auto-lock
-TBD
+App can now be locked both manually (by hitting `CTRL-L`) and automatically. By default, only the manual method is active, but you can choose to auto-lock the application after a certain amount of time (`Auto lock when inactive for`) and/or when the screensaver turns on (`Auto lock on system lock`).
 
 ### CLI
 TBD
