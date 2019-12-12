@@ -57,4 +57,8 @@ To import/export a file, just open the hamburger menu on the top right, select I
 App can now be locked both manually (by hitting `CTRL-L`) and automatically. By default, only the manual method is active, but you can choose to auto-lock the application after a certain amount of time (`Auto lock when inactive for`) and/or when the screensaver turns on (`Auto lock on system lock`).
 
 ### CLI
-TBD
+A simplified version of OTPClient is now available as CLI. Currently, only two operations are supported:
+- `list`: this will print all pairs of account and issuer that are in the database
+- `show`: this will show the OTP for a given account/issuer.
+
+You can call `otpclient-cli help` to get more details on how to use the CLI
