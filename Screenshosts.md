@@ -1,4 +1,4 @@
-![](https://github.com/paolostivanin/OTPClient/blob/master/data/screenshots/emptymainwin.png?raw=true "Empty main window")
+![](https://github.com/paolostivanin/OTPClient/blob/master/data/screenshots/emptymain.png?raw=true "Empty main window")
 ![](https://github.com/paolostivanin/OTPClient/blob/master/data/screenshots/main.png?raw=true "Main window")
 ![](https://github.com/paolostivanin/OTPClient/blob/master/data/screenshots/manualadd.png?raw=true "Add new token")
 ![](https://github.com/paolostivanin/OTPClient/blob/master/data/screenshots/hambmenu.png?raw=true "Settings menu")
