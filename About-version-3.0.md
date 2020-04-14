@@ -1,7 +1,7 @@
 ## Build requirements
 |Name|Min Version|
 |----|-----------|
-|Meson | 0.47.0 |
+|Meson | 0.46.0 |
 
 
 ## Requirements
