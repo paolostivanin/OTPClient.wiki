@@ -1,6 +1,7 @@
-To install Flatpak, follow the [official guide](https://flatpak.org/getting.html). To install OTPClient, open a terminal and the execute:
+To install Flatpak, follow the [official guide](https://flatpak.org/getting.html).
+
+To install OTPClient, open a terminal and the execute:
 ```
-flatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo
 flatpak install flathub com.github.paolostivanin.OTPClient
 ```
 
