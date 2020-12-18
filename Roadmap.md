@@ -5,7 +5,13 @@ This release will be GTK>=4.0 only. I will drop support for the older toolkit an
 
 Therefore, the new minimum requirements will be:
 
-```
-GTK:  3.18 => 4.0
-ZBar: 0.10 => 0.20
-```
+|Name|Min Version|
+|----|-----------|
+|GTK+|4.0|
+|Glib|2.56|
+|jansson|2.10.0|
+|libgcrypt|1.8.0|
+|libzip|1.5.0|
+|libpng|1.2.0|
+|[libcotp](https://github.com/paolostivanin/libcotp)|1.2.1|
+|zbar|0.20|
