@@ -16,4 +16,4 @@ Personally, I prefer to spend time on development rather than packaging for the 
 |Gentoo linux|https://github.com/mPolr/overlay|
 |Ubuntu|https://launchpad.net/~dawidd0811/+archive/ubuntu/otpclient|
 |OpenSUSE <= 15.2 | https://build.opensuse.org/project/show/home:polslinux:otpclient |
-|OpenSUSE > 15.2 and Tumbleweed | part of the official repo :tada:  |
+|OpenSUSE >= 15.3 and Tumbleweed | part of the official repo :tada:  |
