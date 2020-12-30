@@ -15,3 +15,5 @@ Therefore, the new minimum requirements will be:
 |libpng|1.2.0|
 |[libcotp](https://github.com/paolostivanin/libcotp)|1.2.1|
 |zbar|0.20|
+
+Should your system not be compatible with these requirements, please switch to the flatpak version (or upgrade your OS :))
