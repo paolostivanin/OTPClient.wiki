@@ -16,4 +16,4 @@ Therefore, the new minimum requirements will be:
 |[libcotp](https://github.com/paolostivanin/libcotp)|1.2.1|
 |zbar|0.20|
 
-Should your system not be compatible with these requirements, please switch to the flatpak version (or upgrade your OS :))
+Should your system not be compatible with those requirements, please switch to the flatpak version (or upgrade your OS :))
