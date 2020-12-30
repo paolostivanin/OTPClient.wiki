@@ -8,7 +8,7 @@ Therefore, the new minimum requirements will be:
 |Name|Min Version|
 |----|-----------|
 |GTK+|4.0|
-|Glib|2.56|
+|Glib|2.58|
 |jansson|2.10.0|
 |libgcrypt|1.8.0|
 |libzip|1.5.0|
