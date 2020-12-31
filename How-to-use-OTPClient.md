@@ -62,6 +62,6 @@ App can now be locked both manually (by hitting `CTRL-L`) and automatically. By 
 A simplified version of OTPClient is now available as CLI. Currently, only two operations are supported:
 - `list`: this will print all pairs of account and issuer that are in the database
 - `show`: this will show the OTP for a given account/issuer.
-- `export`: this will export data in either one of the following format: andotp (both plain and encrypted), freeotpplus and aegis
+- `export`: this will export data in either one of the following format: `andotp_plain`, `andotp_encrypted`, `freeotpplus` and `aegis`
 
 You can call `otpclient-cli help` to get more details on how to use the CLI
