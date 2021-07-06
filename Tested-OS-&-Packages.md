@@ -2,7 +2,7 @@ Every pull request and every commit to master is tested (= check that OTPClient 
 - Ubuntu 18.04
 - Ubuntu latest stable
 - Fedora latest stable
-- OpenSUSE Leap
+- OpenSUSE Leap (my current distro)
 - OpenSUSE Tumbleweed (my current distro)
 - Arch Linux
 - Debian latest stable
@@ -19,3 +19,4 @@ Personally, I prefer to spend time on development rather than packaging for the 
 |Ubuntu >= 20.10 | part of the official repo :tada:  |
 |OpenSUSE <= 15.2 | https://build.opensuse.org/project/show/home:polslinux:otpclient |
 |OpenSUSE >= 15.3 and Tumbleweed | part of the official repo :tada:  |
+|NixOS >= 21.11 and unstable | part of the official repo :tada: |
