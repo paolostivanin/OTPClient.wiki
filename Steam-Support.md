@@ -1,6 +1,6 @@
 About implementing full support for SteamGuard, that **won't happen**.
 
-I fully support and quote the author of andOTP, so I'm just going to leave the link here for more details: https://github.com/andOTP/andOTP/wiki/Special-features#steamguard-codes
+I fully support and quote the author of andOTP, so I'm just going to leave the link here for more details: https://github.com/andOTP/andOTP/wiki/Shared-secrets#steam
 
 Short summary:
 * full support for Steam will **never** be introduced in OTPClient
