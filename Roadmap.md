@@ -1,7 +1,7 @@
-Release 3.0.0 (**tentative**: Oct 2021)
+Release 3.0.0 (TBD)
 - https://github.com/paolostivanin/OTPClient/projects/5
 
-This release will be GTK>=4.0 only. I will drop support for the older toolkit and older deps (this simplifies development, sorry).
+This release will be GTK >= 4.0 only. I will drop support for the older toolkit and older deps (this simplifies development, sorry).
 
 Therefore, the new minimum requirements will be:
 
