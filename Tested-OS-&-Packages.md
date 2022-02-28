@@ -17,6 +17,6 @@ Personally, I prefer to spend time on development rather than packaging for the 
 |Debian >= 11, testing and unstable| part of the official repo :tada:  |
 |Ubuntu <= 20.04 |previous ppa is no longer maintained. If someone wants to step up, please write me|
 |Ubuntu >= 20.10 | part of the official repo :tada:  |
-|OpenSUSE <= 15.2 | https://build.opensuse.org/project/show/home:polslinux:otpclient |
-|OpenSUSE >= 15.3 and Tumbleweed | part of the official repo :tada:  |
+|OpenSUSE <= 15.4 | https://build.opensuse.org/project/show/home:polslinux:otpclient |
+|OpenSUSE Tumbleweed | part of the official repo :tada:  |
 |NixOS >= 21.11 and unstable | part of the official repo :tada: |
