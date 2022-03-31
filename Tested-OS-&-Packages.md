@@ -1,6 +1,6 @@
 Every pull request and every commit to master is tested (= check that OTPClient can be compiled) on the following systems:
-- Ubuntu 18.04
-- Ubuntu latest stable
+- Ubuntu 20.04
+- Ubuntu rolling
 - Fedora latest stable
 - OpenSUSE Leap (my current distro)
 - OpenSUSE Tumbleweed (my current distro)
@@ -14,8 +14,8 @@ Personally, I prefer to spend time on development rather than packaging for the 
 |:-:|:---:|
 |Archlinux|https://aur.archlinux.org/packages/otpclient|
 |Gentoo linux|https://github.com/mPolr/overlay|
-|Debian >= 11, testing and unstable| part of the official repo :tada:  |
-|Ubuntu <= 20.04 |previous ppa is no longer maintained. If someone wants to step up, please write me|
+|Debian stable, testing and unstable| part of the official repo :tada:  |
+|Ubuntu = 20.04 |previous ppa is no longer maintained. If someone wants to step up, please write me|
 |Ubuntu >= 20.10 | part of the official repo :tada:  |
 |OpenSUSE Leap <= 15.4 | https://build.opensuse.org/project/show/home:polslinux:otpclient |
 |OpenSUSE Tumbleweed | part of the official repo :tada:  |
