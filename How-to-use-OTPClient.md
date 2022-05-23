@@ -46,7 +46,7 @@ By default, a token is searched by its `label`. If you prefer searching by `Issu
 Please note that **it's not possible** to search by label **and** issuer at the same time
 
 ### Sort token
-It's possible to sort the tokens on the main view by either account or issuer, by just clicking on the relative column headers called "Account" and "Issuer".
+It's possible to sort tokens on the main view by first clicking on the "double arrows" button at the top left of the title bar, and then dragging and dropping tokens where wanted. When you're done, you must click again the "double arrows" button.
 
 ### Import and Export
 OTPClient supports:
