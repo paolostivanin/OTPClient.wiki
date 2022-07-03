@@ -7,6 +7,7 @@
 * [Sort token](#sort-token)
 * [Import and Export](#import-and-export)
 * [Lock and Auto-lock](#lock-and-auto-lock)
+* [Secret Service Integration](#secret-service-integration)
 * [CLI](#cli)
 
 ### First run
@@ -57,6 +58,10 @@ To import/export a file, just open the hamburger menu on the top right, select I
 
 ### Lock and Auto-lock
 App can now be locked both manually (by hitting `CTRL-L`) and automatically. By default, only the manual method is active, but you can choose to auto-lock the application after a certain amount of time (`Auto lock when inactive for`) and/or when the screensaver turns on (`Auto lock on system lock`).
+
+### Secret Service Integration
+Since 2.6.0, OTPClient now uses the OS' secret service to store the password. This means that, once you're logged in, you won't have to type the password anymore.
+To disable this behavior, you need to either enable "Hamburger menu -> Settings -> Disable Secret Service" or edit the config file (`~/.config/otpclient.cfg`) and set `disable_secret_service=true`.
 
 ### CLI
 A simplified version of OTPClient is now available as CLI. Currently, only two operations are supported:
