@@ -15,8 +15,8 @@ Personally, I prefer to spend time on development rather than packaging for the 
 |Archlinux|https://aur.archlinux.org/packages/otpclient|
 |Gentoo linux|https://github.com/mPolr/overlay|
 |Debian stable, testing and unstable| part of the official repo :tada:  |
-|Ubuntu = 20.04 |previous ppa is no longer maintained. If someone wants to step up, please write me|
-|Ubuntu >= 20.10 | part of the official repo :tada:  |
+|Ubuntu = 18.04/20.04 |[OTPClient PPA](https://launchpad.net/~polslinux/+archive/ubuntu/otpclient)|
+|Ubuntu >= 20.10 | part of the official repo :tada: (for updates [OTPClient PPA](https://launchpad.net/~polslinux/+archive/ubuntu/otpclient))  |
 |OpenSUSE Leap <= 15.4 | https://build.opensuse.org/project/show/home:polslinux:otpclient |
 |OpenSUSE Tumbleweed | part of the official repo :tada:  |
 |NixOS >= 21.11 and unstable | part of the official repo :tada: |
