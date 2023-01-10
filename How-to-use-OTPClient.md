@@ -50,10 +50,6 @@ Please note that **it's not possible** to search by label **and** issuer at the 
 It's possible to sort tokens on the main view by first clicking on the "double arrows" button at the top left of the title bar, and then dragging and dropping tokens where wanted. When you're done, you must click again the "double arrows" button.
 
 ### Import and Export
-OTPClient supports:
-- importing encrypted [Authenticator Plus](https://play.google.com/store/apps/details?id=com.mufri.authenticatorplus) backup
-- importing and exporting both encrypted (andOTP **v0.6.3 and greater**) and plain text [andOTP](https://github.com/andOTP/andOTP/) backups.
-
 To import/export a file, just open the hamburger menu on the top right, select Import or Export and then select the correct provider.
 
 ### Lock and Auto-lock
