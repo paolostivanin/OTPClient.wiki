@@ -17,7 +17,7 @@ Personally, I prefer to spend time on development rather than packaging for the 
 |Debian stable, testing and unstable| part of the official repo :tada:  |
 |Ubuntu LTS (>= 18.04) |[OTPClient PPA](https://launchpad.net/~polslinux/+archive/ubuntu/otpclient)|
 |Ubuntu >= 20.10 | part of the official repo :tada:|
-|OpenSUSE Leap <= 15.4 | https://build.opensuse.org/project/show/home:polslinux:otpclient |
+|OpenSUSE Leap <= 15.5 | https://build.opensuse.org/project/show/home:polslinux:otpclient |
 |OpenSUSE Tumbleweed | part of the official repo :tada:  |
 |NixOS >= 21.11 and unstable | part of the official repo :tada: |
 | Fedora >= 35 | https://build.opensuse.org/project/show/home:polslinux:otpclient |
