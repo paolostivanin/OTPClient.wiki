@@ -57,7 +57,7 @@ App can now be locked both manually (by hitting `CTRL-L`) and automatically. By 
 
 ### Secret Service Integration
 Since 2.6.0, OTPClient now uses the OS' secret service to store the password. This means that, once you're logged in, you won't have to type the password anymore.
-To disable this behavior, you need to either enable "Hamburger menu -> Settings -> Disable Secret Service" or edit the config file (`~/.config/otpclient.cfg`) and set `disable_secret_service=true`.
+To disable this behavior, you need to either disable "Hamburger menu -> Settings -> Use Secret Service" or edit the config file (`~/.config/otpclient.cfg`) and set `use_secret_service=false`.
 
 ### CLI
 A simplified version of OTPClient is now available as CLI. Currently, only two operations are supported:
