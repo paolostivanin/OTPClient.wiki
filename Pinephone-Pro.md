@@ -9,3 +9,5 @@ libsecret-1-0 libsecret-1-dev libqrencode-dev qrencode
 ```
 
 After everything is installed, you can simply follow the instructions written [here](https://github.com/paolostivanin/OTPClient#manual-installation).
+
+Thanks to @kbmetz for this how-to.
