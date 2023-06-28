@@ -20,7 +20,7 @@ Personally, I prefer to spend time on development rather than packaging for the 
 |OpenSUSE Leap <= 15.5 | https://build.opensuse.org/project/show/home:polslinux:otpclient |
 |OpenSUSE Tumbleweed | part of the official repo :tada:  |
 |NixOS >= 21.11 and unstable | part of the official repo :tada: |
-| Fedora >= 35 | https://build.opensuse.org/project/show/home:polslinux:otpclient |
+| Fedora >= 37 | https://build.opensuse.org/project/show/home:polslinux:otpclient |
 | Void | part of the official repo :tada: |
 
 
