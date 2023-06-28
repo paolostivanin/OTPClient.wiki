@@ -21,7 +21,7 @@ Personally, I prefer to spend time on development rather than packaging for the 
 |OpenSUSE Tumbleweed | part of the official repo :tada:  |
 |NixOS >= 21.11 and unstable | part of the official repo :tada: |
 | Fedora >= 35 | https://build.opensuse.org/project/show/home:polslinux:otpclient |
-| Void | part of the official repo |
+| Void | part of the official repo :tada: |
 
 
 Note for Ubuntu users: if you are using an LTS release, I suggest you use the above PPA, so you'll get every update that comes out. For non-LTS users, you can find OTPClient in the official repo, but you won't get any update.
