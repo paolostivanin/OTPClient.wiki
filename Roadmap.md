@@ -1,4 +1,4 @@
-Release 4.0.0 (Jun 2024, https://github.com/paolostivanin/OTPClient/issues/123):
+**Release 4.0.0** (Jun 2024, https://github.com/paolostivanin/OTPClient/issues/123):
 
 | Release type | Estimated date | Note | Released |
 |:------------:|:--------------:|:----:|:--------:|
