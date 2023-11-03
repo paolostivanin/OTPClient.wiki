@@ -60,7 +60,7 @@ Since 2.6.0, OTPClient now uses the OS' secret service to store the password. Th
 To disable this behavior, you need to either disable "Hamburger menu -> Settings -> Use Secret Service" or edit the config file (`~/.config/otpclient.cfg`) and set `use_secret_service=false`.
 
 ### CLI
-A simplified version of OTPClient is now available as CLI. Currently, only two operations are supported:
+A simplified version of OTPClient is now available as CLI. Currently, only three operations are supported:
 - `list`: this will print all pairs of account and issuer that are in the database
 - `show`: this will show the OTP for a given account/issuer.
 - `export`: this will export data in either one of the following format: `andotp_plain`, `andotp_encrypted`, `freeotpplus` and `aegis`
