@@ -13,8 +13,8 @@ To-Do list:
 - [ ] create new UI compatible with GTK5 (replace GtkTreeView, GtkDialog, etc)
 - [ ] implement all current features
   - [ ] drop andOTP support since that it's no longer maintained
-- [ ] Use a technology that will allow OTPClient to work on smaller screen (e.g. libadwaita) (#262)
-- [ ] add full search support (#267)
+- [ ] Use a technology that will allow OTPClient to work on smaller screen (e.g. libadwaita) ([#262](https://github.com/paolostivanin/OTPClient/issues/262))
+- [ ] add full search support ([#267](https://github.com/paolostivanin/OTPClient/issues/267))
 - [ ] seamless support for multiple DBs (e.g. left column dbs, rigth column content)
   - [ ] add option to export DBs one by one
   - [ ] add option to export DBs into a single file
