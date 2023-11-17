@@ -21,8 +21,10 @@ session required pam_limits.so
 ```
 * create a file called, for example, `/etc/security/limits.d/memlock.conf` and add the following text:
 ```
-* soft memlock unlimited
-* hard memlock unlimited
+<your_username> soft memlock unlimited
+<your_username> hard memlock unlimited
 ```
+
+where `<your_username>` is the username you use to login. You can get that string, for example, by executing `whoami` from the terminal.
 
 Reboot the system and now `ulimit -l` should show you `unlimited` or whatever other value you have chosen.
