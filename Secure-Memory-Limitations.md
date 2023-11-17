@@ -21,9 +21,8 @@ session required pam_limits.so
 ```
 * create a file called, for example, `/etc/security/limits.d/memlock.conf` and add the following text:
 ```
-* soft memlock 16384
-* hard memlock 16384
+* soft memlock unlimited
+* hard memlock unlimited
 ```
-If you prefer, instead of 16 MB you can also write `unlimited`.
 
-Reboot the system and now `ulimit -l` should show you `16384` or whatever other value you have chosen.
+Reboot the system and now `ulimit -l` should show you `unlimited` or whatever other value you have chosen.
