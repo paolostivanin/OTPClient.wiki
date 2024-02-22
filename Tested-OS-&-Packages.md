@@ -23,7 +23,7 @@ Personally, I prefer to spend time on development rather than packaging for the 
 | Fedora >= 37 | https://build.opensuse.org/project/show/home:polslinux:otpclient |
 | Void | part of the official repo :tada: |
 
-Note for Fedora users: even though the repo is hosted on opensuse.org, the packages are built on Fedora. You can add the repo with, for example, `dnf config-manager --add-repo https://download.opensuse.org/repositories/home:/polslinux:/otpclient/Fedora_39/` . Pay attention at the version number at the end of the URL though.
+:spiral_notepad: Note for Fedora users: even though the repo is hosted on opensuse.org, the packages are built on Fedora. You can add the repo with, for example, `dnf config-manager --add-repo https://download.opensuse.org/repositories/home:/polslinux:/otpclient/Fedora_39/` . Pay attention at the version number at the end of the URL though.
 
 
-Note for Ubuntu users: if you are using an LTS release, I suggest you use the above PPA, so you'll get every update that comes out. For non-LTS users, you can find OTPClient in the official repo, but you won't get any update.
+:spiral_notepad: Note for Ubuntu users: if you are using an LTS release, I suggest you use the above PPA, so you'll get every update that comes out. For non-LTS users, you can find OTPClient in the official repo, but you won't get any update.
