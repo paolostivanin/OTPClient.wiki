@@ -1,5 +1,5 @@
 Every pull request and every commit to master is tested (= check that OTPClient can be compiled) on the following systems:
-- Ubuntu 20.04
+- Ubuntu 24.04
 - Ubuntu rolling
 - Fedora latest stable
 - OpenSUSE Leap (my current distro)
