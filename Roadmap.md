@@ -1,12 +1,12 @@
-**Release 4.0.0** (https://github.com/paolostivanin/OTPClient/issues/123):
+**Release 5.0.0** (https://github.com/paolostivanin/OTPClient/issues/123):
 
 | Release type | Estimated date | Note | Released |
 |:------------:|:--------------:|:----:|:--------:|
-| alpha1 | Sep 2024 | - | :x: |
-| alpha2 | Nov 2024 | - | :x: |
-| beta1 | Dec 2024 | feature freeze | :x: |
-| rc | Jan 2025 | - | :x: |
-| stable | Feb 2025 | - | :x: |
+| alpha1 | Dec 2024 | - | :x: |
+| alpha2 | Jan 2025 | - | :x: |
+| beta1 | Feb 2025 | feature freeze | :x: |
+| rc | Mar 2025 | - | :x: |
+| stable | Apr 2025 | - | :x: |
 
 
 To-Do list:
