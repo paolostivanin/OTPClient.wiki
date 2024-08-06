@@ -13,7 +13,7 @@ Couldn't allocate secure memory
 If the same should happen also to you, please before opening an issue here on GitHub try to increase the memlock value by following the steps written below.
 
 ## How to set memlock
-On Ubuntu 16.04, openSUSE Leap 15 and probably other distros, the `memlock` default value is very low (`64 KB`, you can check that from the terminal using `ulimit -l`).
+On some distros, the `memlock` default value is very low (you can check that from the terminal using `ulimit -l`).
 This may lead to crashes even with few tokens (~20), so it's highly recommended to increase that value to a more sane number. To do that, please follow these steps:
 * if `pam_limits` is not already there (`grep -rni pam_limits /etc/pam.d/`) append to the file `/etc/pam.d/common-session` the following text:
 ```
