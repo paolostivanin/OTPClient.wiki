@@ -8,7 +8,7 @@ couldn't lock 16384 bytes of memory (secret_file_backend): Cannot allocate memor
 ```
 or
 ```
-couldn't lock 16384 bytes of memory (secret_session): Impossibile allocare memoria
+couldn't lock 16384 bytes of memory (secret_session): Cannot allocate memory
 ```
 or
 ```
