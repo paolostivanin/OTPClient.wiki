@@ -1,5 +1,5 @@
 ## OTPClient crashes
-When that happens, it's very likely due to secure memory. Most operating systems have sane defaults, while some others have a very low value. For OTPClient, it is suggested to have a memlock limit either greater than `67108864 KB` or `unlimited`. You can check that with `ulimit -l`, which will show the maximum size of memory, in KB, that can be locked into RAM.
+When that happens, it's very likely due to secure memory. Most operating systems have sane defaults, while some others have a very low value. For OTPClient, it is suggested to have a memlock limit either greater than `67108864 bytes (64MiB)` or `unlimited`. You can check that with `ulimit -l`, which will show the maximum size of memory, in KB, that can be locked into RAM.
 
 If you execute the program from the terminal, you should see something similar to the following:
 
