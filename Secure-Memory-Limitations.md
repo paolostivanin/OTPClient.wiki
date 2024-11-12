@@ -22,7 +22,7 @@ If the same should happen also to you, please before opening an issue here on Gi
 ```
 session required pam_limits.so
 ```
-* create a file called, for example, `/etc/security/limits.d/memlock.conf` and add the following text:
+* then, locate if a file containing the limits exists with `grep -rni memlock /etc/security/`. If none exists, you can create a file called, for example, `/etc/security/limits.d/memlock.conf` and add the following text:
 ```
 <your_username> soft memlock unlimited
 <your_username> hard memlock unlimited
