@@ -50,7 +50,8 @@ Please note that **it's not possible** to search by label **and** issuer at the 
 It's possible to sort tokens on the main view by first clicking on the "double arrows" button at the top left of the title bar, and then dragging and dropping tokens where wanted. When you're done, you must click again the "double arrows" button.
 
 ### Import and Export
-To import/export a file, just open the hamburger menu on the top right, select Import or Export and then select the correct provider.
+* Export: to export, click on the `hamburger` menu on the **top right** and select 'Export'
+* Import: to import from a third party, click on the `+` menu on the **top left** and select 'Import from third party'
 
 ### Lock and Auto-lock
 App can now be locked both manually (by hitting `CTRL-L`) and automatically. By default, only the manual method is active, but you can choose to auto-lock the application after a certain amount of time (`Auto lock when inactive for`) and/or when the screensaver turns on (`Auto lock on system lock`).
