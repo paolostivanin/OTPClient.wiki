@@ -26,8 +26,8 @@ Personally, I prefer to spend time on development rather than packaging for the 
 :spiral_notepad: Note for Fedora users: even though the repo is hosted on opensuse.org, the packages are built on Fedora. You can add the repo with, for example:
 
 ```
-sudo dnf config-manager --add-repo https://download.opensuse.org/repositories/home:/polslinux:/otpclient/Fedora_39/
-sudo rpm --import https://download.opensuse.org/repositories/home:/polslinux:/otpclient/Fedora_39/repodata/repomd.xml.key
+sudo dnf config-manager addrepo --from-repofile=https://download.opensuse.org/repositories/home:/polslinux:/otpclient/Fedora_41/home:polslinux:otpclient.repo
+sudo rpm --import https://download.opensuse.org/repositories/home:/polslinux:/otpclient/Fedora_41/repodata/repomd.xml.key
 ```
 
 Pay attention at **the version number at the end of the URL** though.
