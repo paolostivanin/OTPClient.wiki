@@ -2,11 +2,11 @@
 
 | Release type | Estimated date | Note | Released |
 |:------------:|:--------------:|:----:|:--------:|
-| alpha1 | Dec 2024 | - | :x: |
-| alpha2 | Jan 2025 | - | :x: |
-| beta1 | Feb 2025 | feature freeze | :x: |
-| rc | Mar 2025 | - | :x: |
-| stable | Apr 2025 | - | :x: |
+| alpha1 | Dec 2025 | - | :x: |
+| alpha2 | Jan 2026 | - | :x: |
+| beta1 | Feb 2026 | feature freeze | :x: |
+| rc | Mar 2026 | - | :x: |
+| stable | Apr 2026 | - | :x: |
 
 
 To-Do list:
