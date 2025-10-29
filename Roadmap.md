@@ -15,12 +15,15 @@ To-Do list:
   - [ ] columns must be resizable
   - [ ] rows must be reordable
 - [ ] implement the following features
-  - [ ] import QR from webcam or file (drop clipboard)
-  - [ ] 
-  - [ ] 
-  - [ ] 
-- [ ] add full search support ([#267](https://github.com/paolostivanin/OTPClient/issues/267))
+  - [ ] Load QR from webcam or file (drop clipboard)
+  - [ ] Add manually (same as now)
+  - [ ] Import from 3rd party (same as now)
+  - [ ] Export (same as now)
+  - [ ] Database mgmt (same as now)
+  - [ ] Settings (same as now)
+  - [ ] Keyboard shortcuts
+  - [ ] Right click menu on row
+  - [ ] Full search support ([#267](https://github.com/paolostivanin/OTPClient/issues/267))
 - [ ] seamless support for multiple DBs (e.g. left column dbs, rigth column content)
-  - [ ] add option to export DBs one by one
-  - [ ] add option to export DBs into a single file
+  - [ ] add per-DB import/export
 - [ ] extensive testing
