@@ -10,10 +10,10 @@
 
 
 To-Do list:
-- [ ] create new UI compatible with GTK5 (replace GtkTreeView, GtkDialog, etc)
-  - [ ] use a technology that will allow OTPClient to work on smaller screen (e.g. libadwaita) ([#262](https://github.com/paolostivanin/OTPClient/issues/262))
-  - [ ] columns must be resizable
-  - [ ] rows must be reordable
+- [x] create new UI compatible with GTK5 (replace GtkTreeView, GtkDialog, etc)
+  - [x] use a technology that will allow OTPClient to work on smaller screen (e.g. libadwaita) ([#262](https://github.com/paolostivanin/OTPClient/issues/262))
+  - [x] columns must be resizable
+  - [x] rows must be reordable
 - [ ] implement the following features
   - [ ] Load QR from webcam or file (drop clipboard)
   - [ ] Add manually (same as now)
