@@ -2,7 +2,7 @@
 
 | Release type | Estimated date | Note | Released |
 |:------------:|:--------------:|:----:|:--------:|
-| alpha1 | Mar 2026 | - | :x: |
+| alpha1 | Mar 2026 | - | :heavy_check_mark: : |
 | alpha2 | June 2026 | - | :x: |
 | beta1 | Sep 2026 | feature freeze | :x: |
 | rc | Nov 2026 | - | :x: |
