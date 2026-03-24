@@ -4,6 +4,7 @@
 |:------------:|:--------------:|:----:|:--------:|
 | alpha1 | Mar 2026 | - | :white_check_mark: |
 | alpha2 | Apr 2026 | - | :x: |
+| alpha3 | May 2026 | - | :x: |
 | beta1 | Jul 2026 | feature freeze | :x: |
 | rc | Sep 2026 | - | :x: |
 | stable | Oct 2026 | - | :x: |
