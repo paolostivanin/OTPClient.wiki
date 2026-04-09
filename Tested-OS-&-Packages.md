@@ -13,11 +13,9 @@ Personally, I prefer to spend time on development rather than packaging for the 
 |Distro|Link|
 |:-:|:---:|
 |Archlinux|https://aur.archlinux.org/packages/otpclient|
-|Gentoo linux|https://github.com/mPolr/overlay|
 |Debian stable, testing and unstable| part of the official repo :tada:  |
-|Ubuntu LTS (>= 22.04) |[OTPClient PPA](https://launchpad.net/~polslinux/+archive/ubuntu/otpclient)|
+|Ubuntu LTS (>= 24.04) |[OTPClient PPA](https://launchpad.net/~polslinux/+archive/ubuntu/otpclient)|
 |Ubuntu >= 20.10 | part of the official repo :tada:|
-|OpenSUSE Leap <= 15.6 | https://build.opensuse.org/project/show/home:polslinux:otpclient |
 |OpenSUSE Leap 16.0 and Tumbleweed | part of the official repo :tada:  |
 |NixOS >= 21.11 and unstable | part of the official repo :tada: |
 | Fedora >= 37 | https://build.opensuse.org/project/show/home:polslinux:otpclient |
