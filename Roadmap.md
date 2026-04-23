@@ -1,4 +1,4 @@
-**Release 5.0.0** (https://github.com/paolostivanin/OTPClient/issues/123):
+**Release 5.0.0**:
 
 | Release type | Estimated date | Note | Released |
 |:------------:|:--------------:|:----:|:--------:|
