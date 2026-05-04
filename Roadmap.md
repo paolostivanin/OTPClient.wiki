@@ -8,5 +8,5 @@
 | beta1 | 16/Apr/2026 | - | :white_check_mark: |
 | beta2 | 23/Apr/2026 | feature freeze | :white_check_mark: |
 | beta3 | 27/Apr/2026 | - | :white_check_mark: |
-| rc | May 2026 | - | :x: |
+| rc | 04/May/2026 | - | :white_check_mark: |
 | stable | May/Jun 2026 | - | :x: |
