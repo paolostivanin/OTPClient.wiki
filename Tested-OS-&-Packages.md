@@ -9,7 +9,7 @@ Personally, I prefer to spend time on development rather than packaging for the 
 |Ubuntu >= 20.10 | part of the official repo :tada:|
 |OpenSUSE Leap 16.0 and Tumbleweed | part of the official repo :tada:  |
 |NixOS >= 21.11 and unstable | part of the official repo :tada: |
-| Fedora >= 37 | https://build.opensuse.org/project/show/home:polslinux:otpclient |
+| Fedora | https://build.opensuse.org/project/show/home:polslinux:otpclient |
 | Void | part of the official repo :tada: |
 
 :spiral_notepad: Note for Fedora users: even though the repo is hosted on opensuse.org, the packages are built on Fedora. You can add the repo with, for example:
