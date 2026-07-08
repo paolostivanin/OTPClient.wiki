@@ -10,6 +10,6 @@ Personally, I prefer to spend time on development rather than packaging for the 
 |OpenSUSE Leap 16.0 and Tumbleweed | part of the official repo |
 |NixOS >= 21.11 and unstable | part of the official repo |
 | Fedora | see note below  :notebook:  |
-| Void | part of the official repo :tada: |
+| Void | part of the official repo |
 
 :notebook: For **Fedora**, **Ubuntu LTS** and **Debian stable/testing** users, you should add my repository in order to get all updates for OTPClient and libcotp: https://software.opensuse.org/download.html?project=home:polslinux:otpclient&package=otpclient
