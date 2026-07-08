@@ -4,22 +4,12 @@ Personally, I prefer to spend time on development rather than packaging for the 
 |Distro|Link|
 |:-:|:---:|
 |Archlinux|https://aur.archlinux.org/packages/otpclient|
-|Debian stable, testing and unstable| part of the official repo :tada:  |
-|Ubuntu LTS (>= 24.04) |[OTPClient PPA](https://launchpad.net/~polslinux/+archive/ubuntu/otpclient)|
-|Ubuntu >= 20.10 | part of the official repo :tada:|
-|OpenSUSE Leap 16.0 and Tumbleweed | part of the official repo :tada:  |
-|NixOS >= 21.11 and unstable | part of the official repo :tada: |
+|Debian stable, testing and unstable| part of the official repo + see note below|
+|Ubuntu LTS (>= 24.04) | part of the official repo + see note below|
+|Ubuntu >= 20.10 | part of the official repo |
+|OpenSUSE Leap 16.0 and Tumbleweed | part of the official repo |
+|NixOS >= 21.11 and unstable | part of the official repo |
 | Fedora | https://build.opensuse.org/project/show/home:polslinux:otpclient |
 | Void | part of the official repo :tada: |
 
-:spiral_notepad: Note for Fedora users: even though the repo is hosted on opensuse.org, the packages are built on Fedora. You can add the repo with, for example:
-
-```
-sudo dnf config-manager addrepo --from-repofile=https://download.opensuse.org/repositories/home:/polslinux:/otpclient/Fedora_41/home:polslinux:otpclient.repo
-sudo rpm --import https://download.opensuse.org/repositories/home:/polslinux:/otpclient/Fedora_41/repodata/repomd.xml.key
-```
-
-Pay attention at **the version number at the end of the URL** though.
-
-
-:spiral_notepad: Note for Ubuntu users: if you are using an LTS release, I suggest you use the above PPA, so you'll get every update that comes out. For non-LTS users, you can find OTPClient in the official repo, but you won't get any update.
+For Fedora, Ubuntu LTS and Debian stable/testing users, you should add my repository in order to get all updates for OTPClient and libcotp: https://software.opensuse.org/download.html?project=home:polslinux:otpclient&package=otpclient
